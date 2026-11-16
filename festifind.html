@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="The design and research behind FestiFind, Vincent Von Wachter’s wearable Bluetooth tracker proof of concept.">
+  <meta name="theme-color" content="#080b15">
+  <title>FestiFind · Vincent Von Wachter</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="index.html" aria-label="Vincent Von Wachter, home"><span class="monogram" aria-hidden="true">VV</span><span>Vincent Von Wachter</span></a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="index.html#work">Work</a>
+        <a href="index.html#about">About</a>
+        <a class="nav-external" href="https://www.linkedin.com/in/vincent-von-wachter-945246315/">LinkedIn <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="case-hero">
+      <div class="wrap case-hero-inner">
+        <div>
+          <a class="back-link" href="index.html#work"><span aria-hidden="true">←</span> Featured work</a>
+          <p class="eyebrow"><span class="signal-dot" aria-hidden="true"></span> University Honors College Capstone · Spring 2026</p>
+          <h1>Festi<span>Find</span></h1>
+          <p class="case-deck">A Bluetooth Low Energy tracker concept for finding friends in a crowd.</p>
+          <a class="button" href="#blueprint">View the blueprint <span aria-hidden="true">↓</span></a>
+        </div>
+        <figure class="case-cover">
+          <img src="assets/bracelet-concept.jpg" width="1200" height="1200" alt="Colorful kandi bracelets with large beaded charms">
+          <figcaption>Kandi bracelets inspired the proposed tag’s shape and size.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <div class="wrap case-body">
+      <section class="case-row" aria-labelledby="problem-title">
+        <h2 id="problem-title">The problem</h2>
+        <div class="prose">
+          <p>While attending Lollapalooza, I got separated from my friends. I checked Find My and still couldn’t find my group. That experience made me wonder whether a tracker designed specifically for a festival could help friends meet up in a crowded venue.</p>
+          <p>I designed FestiFind around something attendees already wear. The idea was a small tag that clips onto a kandi bracelet like a charm.</p>
+        </div>
+      </section>
+
+      <section id="blueprint" class="case-row" aria-labelledby="blueprint-title">
+        <h2 id="blueprint-title">How it would work</h2>
+        <div class="prose">
+          <ol class="steps">
+            <li><strong>Wear the tag.</strong> A small Bluetooth Low Energy tag would send a signal from an attendee’s bracelet.</li>
+            <li><strong>Measure the signal.</strong> Fixed anchors around a stage would measure the angles at which the tag’s signal arrived.</li>
+            <li><strong>Show the position.</strong> An app could combine angle readings from multiple anchors to estimate the tag’s position and show it to friends.</li>
+          </ol>
+          <figure class="blueprint">
+            <img src="assets/festifind-blueprint.jpg" width="916" height="471" alt="The tag sends signals to fixed anchors, which report calculated angles to application software that estimates the tag’s position.">
+            <figcaption>Bluetooth direction-finding diagram from the original FestiFind capstone. <a href="assets/festifind-blueprint.jpg">Open full-size diagram <span aria-hidden="true">↗</span></a></figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="case-row" aria-labelledby="scope-title">
+        <h2 id="scope-title">From idea to proof of concept</h2>
+        <div class="prose">
+          <p>I reached out to the engineering team behind Totem Compass. Their response pointed me toward components I could research, including a small BLE module for the tag and a u-blox direction-finding kit for the anchors.</p>
+          <p>The anchors drove up the cost of building a working system. I proposed that venues cover the shared infrastructure while attendees buy smaller, less expensive tags. With a physical build beyond my semester budget, I focused on documenting the design, researching funding through UMD’s SPIN database, and presenting the concept to classmates.</p>
+          <a class="text-link" href="https://stumpski.github.io/FestiFindCapstone/">Explore the original capstone <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+
+      <section class="case-row" aria-labelledby="skills-title">
+        <h2 id="skills-title">Skills Gained</h2>
+        <div class="prose">
+          <p>Through FestiFind, I learned how to take a problem I’d experienced firsthand and turn it into a solution for many. Researching Bluetooth Low Energy components and talking with engineers at Totem Compass helped me understand what it would take to design something that would meet the requirements I had for my problem. Working through a multi-system design allowed me to better grasp how multiple components work together in a technological solution. I also learned to explain the trade-offs between what I wanted the system to do and what I could realistically build on a semester budget. Lastly, I was able to implement feedback from a variety of perspectives into my design by presenting my capstone to my peers in the Honors College and address their concerns in my final website.</p>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>Vincent Von Wachter</span>
+      <a href="index.html#work">Back to work <span aria-hidden="true">↗</span></a>
+    </div>
+  </footer>
+</body>
+</html>
