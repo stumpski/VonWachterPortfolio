@@ -82,6 +82,9 @@ h2 { font-size: clamp(2rem, 4vw, 3.04rem); }
 .about h4 { margin: 1rem 0 0; font-size: 1rem; }
 .skill-list { display: flex; gap: .55rem; flex-wrap: wrap; margin: .5rem 0 0; padding: 0; list-style: none; }
 .skill-list li { padding: .4em .72em; border: 1px solid #303d5b; border-radius: 6px; background: #121a2e; color: #d9e4ff; font-size: .87rem; }
+.resume { border-top: 1px solid var(--line); }
+.resume-preview { display: block; width: min(100%, 850px); height: clamp(340px, 65vh, 600px); margin-top: 1.25rem; border: 1px solid var(--line); border-radius: 12px; background: var(--panel); }
+.resume-links { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; margin-top: .75rem; }
 .site-footer { border-top: 1px solid var(--line); color: var(--muted); font-size: .85rem; }
 .footer-inner { min-height: 76px; }
 
