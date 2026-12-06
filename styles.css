@@ -43,6 +43,8 @@ h1 span { color: #a4afff; background: var(--gradient); background-clip: text; -w
 .hero-copy, .case-deck { color: var(--muted); font-size: clamp(1.06rem, 2vw, 1.27rem); max-width: 37ch; text-wrap: pretty; }
 .button { display: inline-flex; gap: 1.1rem; align-items: center; min-height: 48px; margin-top: 1.6rem; border-radius: 6px; padding: .65rem 1.03rem; background: #afcaff; color: #101931; font-size: .88rem; font-weight: 750; text-decoration: none; }
 .button:hover { background: #d5dbff; }
+.hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .85rem 1.25rem; margin-top: 1.6rem; }
+.hero-actions .button, .hero-actions .text-link { margin-top: 0; }
 .hero-visual { position: absolute; inset: 0 -4% 0 36%; }
 .signal-field { position: absolute; inset: 0; background: radial-gradient(ellipse at 64% 51%, #593ca438 0%, transparent 62%); }
 #signals { display: block; width: 100%; height: 100%; }
@@ -51,6 +53,17 @@ h1 span { color: #a4afff; background: var(--gradient); background-clip: text; -w
 
 .section { padding-block: 62px; }
 h2 { font-size: clamp(2rem, 4vw, 3.04rem); }
+.intro-video { border-bottom: 1px solid var(--line); text-align: center; }
+.intro-video-player {
+  display: block;
+  width: min(100%, 340px);
+  height: auto;
+  aspect-ratio: 9 / 16;
+  margin: 1.25rem auto 0;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--panel);
+}
 .work h2 { margin-bottom: 1.45rem; }
 .project-card { display: grid; grid-template-columns: 1.12fr 1fr; border-radius: 14px; overflow: hidden; border: 1px solid var(--line); background: var(--panel); }
 .project-card + .project-card { margin-top: 1.25rem; }
@@ -81,6 +94,12 @@ h2 { font-size: clamp(2rem, 4vw, 3.04rem); }
 .case-cover--uncropped img { height: auto; }
 .bag-buddy .case-hero h1 { font-size: clamp(3.45rem, 7.1vw, 6.65rem); }
 .keystone .case-hero h1 { font-size: clamp(2.55rem, 5.9vw, 5.45rem); }
+.safer-homes .case-hero h1 { font-size: clamp(2.5rem, 5.4vw, 5rem); }
+.project-metrics { display: grid; align-content: center; gap: 1.5rem; margin: 0; padding: clamp(1.5rem, 4vw, 3.2rem); background: linear-gradient(135deg, #172943, #201c38); }
+.project-metrics div { display: flex; flex-direction: column-reverse; gap: .25rem; }
+.project-metrics dt { color: var(--muted); font-size: .95rem; }
+.project-metrics dd { margin: 0; color: var(--accent); font-size: clamp(2.5rem, 5vw, 4rem); font-weight: 700; line-height: 1.1; }
+.safer-homes .case-hero .project-metrics { border: 1px solid var(--line); border-radius: 12px; }
 .case-cover figcaption, .blueprint figcaption { font-size: .85rem; color: var(--muted); padding: .75rem 1rem; }
 .case-body { padding-block: 15px 32px; }
 .case-row { display: grid; grid-template-columns: .6fr 1.5fr; gap: clamp(1.3rem, 5vw, 4.5rem); padding-block: clamp(2.25rem, 5vw, 4rem); }

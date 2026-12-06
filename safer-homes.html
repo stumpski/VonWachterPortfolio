@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Vincent Von Wachter’s QUEST team analyzed home repair applications, household need, and regional spending for Rebuilding Together Montgomery County.">
+  <meta name="theme-color" content="#080b15">
+  <title>Safer Homes in Montgomery County · Vincent Von Wachter</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="index.html" aria-label="Vincent Von Wachter, home"><span class="monogram" aria-hidden="true">V V W</span><span>Vincent Von Wachter</span></a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="index.html#work">Work</a>
+        <a href="index.html#about">About</a>
+        <a class="nav-external" href="https://www.linkedin.com/in/vincent-von-wachter-945246315/">LinkedIn <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="safer-homes">
+    <section class="case-hero">
+      <div class="wrap case-hero-inner">
+        <div>
+          <a class="back-link" href="index.html#work"><span aria-hidden="true">←</span> Featured work</a>
+          <p class="eyebrow"><span class="signal-dot" aria-hidden="true"></span> BMGT394H · QUEST Honors Program</p>
+          <h1>Safer Homes in <span>Montgomery County</span></h1>
+          <p class="case-deck">Analyzing regional trends in home repair applications, household need, and funding for Rebuilding Together Montgomery County.</p>
+          <a class="button" href="#poster">View the project poster <span aria-hidden="true">↓</span></a>
+        </div>
+        <dl class="project-metrics">
+          <div><dt>Unique applications analyzed</dt><dd>543</dd></div>
+          <div><dt>Applications mapped to five regions</dt><dd>508</dd></div>
+          <div><dt>Applications with complete need scores</dt><dd>502</dd></div>
+        </dl>
+      </div>
+    </section>
+    <div class="wrap case-body">
+      <section class="case-row" aria-labelledby="client-title">
+        <h2 id="client-title">The client’s questions</h2>
+        <div class="prose">
+          <p>I worked with Rebuilding Together Montgomery County (RTMC) as part of QUEST Can Build It, a multidisciplinary University of Maryland QUEST Honors team. RTMC provides free home repairs and accessibility improvements to eligible homeowners.</p>
+          <p>Our team investigated how applications, household needs, and assistance varied across Upcounty, East County, Midcounty, Downcounty, and West County. We combined RTMC records with Census data to help the client evaluate outreach opportunities and discuss regional needs with county officials.</p>
+        </div>
+      </section>
+      <section class="case-row" aria-labelledby="data-title">
+        <h2 id="data-title">Building a reliable dataset</h2>
+        <div class="prose">
+          <p>The funding workbook contained 3,048 export rows representing 543 unique applications, with application dates spanning December 2016–May 2026. Our team identified 1,654 exact repeated rows and created an application-level dataset so repeated entries would not inflate the results.</p>
+          <p>We counted contracted costs once per application–campaign combination and, after clarification from the client, used the maximum recorded assessed repair count for each application. Missing household information, unmapped ZIP codes, and conflicting values were retained as review flags.</p>
+          <p>We mapped 508 applications to regions and integrated Census estimates from 37 ZIP Code Tabulation Areas. Comparing application totals with regional population and lower-income homeowner estimates gave the client more context for interpreting application volume.</p>
+        </div>
+      </section>
+      <section class="case-row" aria-labelledby="need-title">
+        <h2 id="need-title">Comparing household need</h2>
+        <div class="prose">
+          <p>Our team developed an exploratory 0–100 need score using household income per resident, assessed repair counts, disabled residents, children, and the combination of financial and repair need. We scaled and capped counts to limit the influence of unusually large values.</p>
+          <p>We scored 502 applications and compared relative need across regions using common quartile thresholds. Testing alternative weights retained approximately 82–87% of the original highest-need group, showing how the results responded to different scoring choices. Forty-one applications lacked the information required for a complete score.</p>
+        </div>
+      </section>
+      <section class="case-row" aria-labelledby="findings-title">
+        <h2 id="findings-title">What we found</h2>
+        <div class="prose">
+          <p>Upcounty had the most applications, with 229 compared with Downcounty’s 83. It also had the largest absolute application increase in the 2020–2024 charts. West County had the highest percentage population growth in the Census comparison.</p>
+          <p>Midcounty applicants had the lowest median household income, approximately $24,037. Of its 67 scored applications, 36—approximately 54%—fell into the high or very high relative-need groups. A spending allocation proportional to application counts would have assigned Midcounty approximately $27,417 more in the full extract. Establishing an actual funding shortfall would require outstanding repair costs, completion records, and available funding.</p>
+          <p>Downcounty’s low application-to-lower-income-homeowner ratio raised questions about outreach and application barriers. East County’s comparisons also raised outreach questions, while access to grant funding remained inconclusive. These ratios compare applications accumulated over several years with Census estimates for a particular period.</p>
+          <p>Across the scored applications, the need score and contracted spending had a weak rank correlation of approximately 0.06. Spending varied considerably among applications with similar scores, giving RTMC a starting point for further review.</p>
+        </div>
+      </section>
+      <section class="case-row" aria-labelledby="impact-title">
+        <h2 id="impact-title">Deliverables and impact</h2>
+        <div class="prose">
+          <p>Our team delivered an analytical Excel workbook with need scores and audit flags, reusable CSV datasets, Python analysis and visualization scripts, regional charts, a ZIP-level map, presentation materials, and editable reports and county-official briefings.</p>
+          <p>The project gave RTMC a clearer application-level dataset and regional evidence for reviewing outreach and assistance patterns. Its documented outputs include 543 unique application records, 508 mapped applications, and 502 scored applications. Further client follow-up would establish how the analysis influenced funding, repairs, or operations.</p>
+        </div>
+      </section>
+      <section class="case-row" aria-labelledby="skills-title">
+        <h2 id="skills-title">Skills Gained</h2>
+        <div class="prose">
+          <p>This project combined data analysis with client communication. Our team used Python, pandas, NumPy, Matplotlib, GeoPandas, and Excel to clean records, integrate Census data, explore geographic patterns, and communicate findings. Developing and testing the need indicator involved sensitivity analysis and careful interpretation of the scoring assumptions.</p>
+        </div>
+      </section>
+      <section id="poster" class="case-presentation" aria-labelledby="poster-title">
+        <h2 id="poster-title">Project poster</h2>
+        <div class="slide-player">
+          <iframe src="https://www.canva.com/design/DAHcV65purI/b35gBrh_cdS_iBfc8ElYuQ/view?embed" title="QUEST Can Build It final poster for Rebuilding Together Montgomery County" loading="lazy" allow="fullscreen" allowfullscreen></iframe>
+        </div>
+        <div class="presentation-credit">
+          <p>QCBI Final Poster by jsternsc.</p>
+          <a class="text-link" href="https://www.canva.com/design/DAHcV65purI/b35gBrh_cdS_iBfc8ElYuQ/view?utm_content=DAHcV65purI&amp;utm_campaign=designshare&amp;utm_medium=embeds&amp;utm_source=link" target="_blank" rel="noopener">Open the poster in Canva <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>Vincent Von Wachter</span>
+      <a href="index.html#work">Back to work <span aria-hidden="true">↗</span></a>
+    </div>
+  </footer>
+</body>
+</html>
