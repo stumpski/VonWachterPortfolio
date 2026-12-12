@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Six CMSC 420 projects on reverse-engineering adjacency matrix, binary search tree, B-tree, EKD tree, compressed trie, and directed graph algorithms from Gradescope traces.">
+  <meta name="theme-color" content="#080b15">
+  <title>Black-Box Algorithms | Vincent Von Wachter</title>
+  <link rel="stylesheet" href="styles.css?v=9">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="index.html" aria-label="Vincent Von Wachter, home"><span class="monogram" aria-hidden="true">V</span><span>Vincent Von Wachter</span></a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="index.html#work">Work</a>
+        <a href="index.html#about">About</a>
+        <a class="nav-external" href="https://www.linkedin.com/in/vincent-von-wachter-945246315/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">&#8599;</span></a>
+        <a class="nav-external" href="https://github.com/stumpski" target="_blank" rel="noopener">GitHub <span aria-hidden="true">&#8599;</span></a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="black-box-case">
+    <section class="case-hero" aria-labelledby="project-title">
+      <div class="wrap case-hero-inner">
+        <div>
+          <a class="back-link" href="index.html#work">Featured work</a>
+          <p class="eyebrow">CMSC 420 &middot; Reverse Engineering Advanced Data Structures</p>
+          <h1 id="project-title">Black-Box <span>Algorithms</span></h1>
+          <p class="case-deck">Six black-box projects in which I used Gradescope traces to figure out how data structure and graph algorithms behaved, then implemented those variants in Python.</p>
+          <a class="button" href="#skills">See what I learned</a>
+        </div>
+        <figure class="trace-panel">
+          <figcaption>CMSC 420 project series</figcaption>
+          <pre><code>Project 1  Adjacency matrix
+Project 2  Binary search tree
+Project 3  B-tree
+Project 4  EKD tree
+Project 5  Compressed trie
+Project 6  Directed graphs and DAGs</code></pre>
+        </figure>
+      </div>
+    </section>
+
+    <div class="wrap case-body">
+      <section class="case-row" aria-labelledby="top-skills-title">
+        <h2 id="top-skills-title">Top Skills</h2>
+        <div>
+          <ul class="skill-list" aria-labelledby="top-skills-title">
+            <li>Python</li>
+            <li>Algorithm Design</li>
+            <li>Data Structures &amp; Graphs</li>
+            <li>Black-Box Testing &amp; Reverse Engineering</li>
+            <li>Trace-Based Debugging</li>
+            <li>Test Case Design</li>
+            <li>Technical Documentation</li>
+          </ul>
+        </div>
+      </section>
+      <section class="case-row" aria-labelledby="assignment-title">
+        <h2 id="assignment-title">The Course Projects</h2>
+        <div class="prose">
+          <p>In CMSC420, we started with a short README, method signatures, and a supplied data structure. The professor’s reference implementation was hidden. A familiar algorithm was often a useful starting point, but details such as which side wins a tie, what an unfamiliar method returns, or which item to process first were left for us to infer.</p>
+          <p>Gradescope showed the sequence of operations alongside our output and the expected output. The challenge was to turn those observations into a precise rule and write a Python implementation that could reproduce the behavior on new inputs.</p>
+        </div>
+      </section>
+      <section class="case-row" aria-labelledby="method-title">
+        <h2 id="method-title">How I Worked</h2>
+        <div class="prose">
+          <ol class="steps">
+            <li><strong>Start from a baseline.</strong> Use the lecture algorithm and keep the supplied representation intact.</li>
+            <li><strong>Isolate the first mismatch.</strong> Replay a short trace locally and sketch the state after each operation to see where the results diverge.</li>
+            <li><strong>Test competing rules.</strong> Compare inputs that distinguish candidates, such as equal split coordinates or two graph vertices that are both ready.</li>
+            <li><strong>Check the rule against other traces.</strong> Re-run earlier cases and look for an input that breaks the new explanation.</li>
+          </ol>
+        </div>
+      </section>
+      <section id="skills" class="case-row" aria-labelledby="skills-title">
+        <h2 id="skills-title">What I Learned</h2>
+        <div class="prose">
+          <ul class="steps">
+            <li><strong>Reasoning about state.</strong> The binary search tree and compressed trie projects taught me to track how each operation changes the structure and how those changes affect later queries. A return value can tell you something about the path an algorithm took.</li>
+            <li><strong>Making algorithm choices explicit.</strong> For DAG traversal, two valid topological orders could reveal different rules for choosing the next vertex. In the EKD tree, points exactly on a split exposed a tie-breaking decision. I learned to account for those choices when specifying reproducible behavior.</li>
+            <li><strong>Debugging beyond the first passing case.</strong> A B-tree insertion rule that matched short traces broke on larger ones. That taught me to check which properties a change must preserve across a sequence of operations and to use cases that stress those properties.</li>
+            <li><strong>Writing and explaining precise behavior.</strong> I practiced turning an observation into a rule I could explain, implement in Python, and test independently. That made it easier to document the assumptions behind my code and revisit them when new evidence showed up.</li>
+          </ul>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>Vincent Von Wachter</span>
+      <a href="index.html#work">Back to work</a>
+    </div>
+  </footer>
+</body>
+</html>

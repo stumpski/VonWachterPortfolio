@@ -6,7 +6,7 @@
   <meta name="description" content="Vincent Von Wachter, University of Maryland computer science student. Explore software engineering, Android development, product design, and client consulting projects.">
   <meta name="theme-color" content="#080b15">
   <title>Vincent Von Wachter · Portfolio</title>
-  <link rel="stylesheet" href="styles.css?v=6">
+  <link rel="stylesheet" href="styles.css?v=10">
   <script src="signals.js?v=7" defer></script>
 </head>
 <body>
@@ -17,8 +17,8 @@
       <nav class="nav" aria-label="Main navigation">
         <a href="#work">Work</a>
         <a href="#about">About</a>
-        <a class="nav-external" href="https://www.linkedin.com/in/vincent-von-wachter-945246315/">LinkedIn <span aria-hidden="true">↗</span></a>
-        <a class="nav-external" href="https://github.com/stumpski">GitHub <span aria-hidden="true">&#8599;</span></a>
+        <a class="nav-external" href="https://www.linkedin.com/in/vincent-von-wachter-945246315/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a>
+        <a class="nav-external" href="https://github.com/stumpski" target="_blank" rel="noopener">GitHub <span aria-hidden="true">&#8599;</span></a>
       </nav>
     </div>
   </header>
@@ -49,7 +49,7 @@
              width="720" height="1280" aria-labelledby="video-title"
              poster="assets/welcome-portrait.jpg">
         <source src="assets/welcome.mp4" type="video/mp4">
-        <a href="assets/welcome.mp4">Download the intro video</a>
+        <a href="assets/welcome.mp4" target="_blank" rel="noopener">Download the intro video</a>
       </video>
     </section>
 
@@ -68,25 +68,14 @@
         </div>
       </article>
       <article class="project-card">
-        <figure class="project-image">
-          <img src="assets/festifind-blueprint.jpg" width="916" height="471" alt="Diagram showing how fixed anchors locate the FestiFind Bluetooth tag.">
+        <figure class="project-image project-image--rtmc">
+          <img src="assets/rtmc-logo.png" width="498" height="274" loading="lazy" alt="Rebuilding Together Montgomery County logo">
         </figure>
         <div class="project-content">
-          <p class="eyebrow">University Honors College Capstone</p>
-          <h3>FestiFind</h3>
-          <p>A wearable Bluetooth tracker concept based on rave bracelets, designed to help friends find each other at crowded events.</p>
-          <a class="text-link" href="festifind.html">Read the Case Study <span aria-hidden="true">↗</span></a>
-        </div>
-      </article>
-      <article class="project-card">
-        <figure class="project-image project-image--bag-buddy">
-          <img src="assets/bag-buddy-presentation.jpg" width="1280" height="853" loading="lazy" alt="The Bag Buddy team presents beneath a projected slide showing the inside of a bag.">
-        </figure>
-        <div class="project-content">
-          <p class="eyebrow">QUEST Honors Program · Product Design Project</p>
-          <h3>Bag Buddy</h3>
-          <p>A bag organizer designed to give small, easy-to-lose items a place of their own.</p>
-          <a class="text-link" href="bag-buddy.html">Read the Bag Buddy Case Study <span aria-hidden="true">↗</span></a>
+          <p class="eyebrow">QUEST Honors Program · Data Analysis Consulting</p>
+<h3>Safer Homes In Montgomery County</h3>
+          <p>My QUEST team analyzed home repair applications, household need, and regional spending for Rebuilding Together Montgomery County to support outreach and funding discussions.</p>
+          <a class="text-link" href="safer-homes.html">Read the RTMC Case Study <span aria-hidden="true">↗</span></a>
         </div>
       </article>
       <article class="project-card">
@@ -101,14 +90,55 @@
         </div>
       </article>
       <article class="project-card">
-        <figure class="project-image project-image--rtmc">
-          <img src="assets/rtmc-logo.png" width="498" height="274" loading="lazy" alt="Rebuilding Together Montgomery County logo">
+        <figure class="project-image">
+          <img src="assets/festifind-blueprint.jpg" width="916" height="471" alt="Diagram showing how fixed anchors locate the FestiFind Bluetooth tag.">
         </figure>
         <div class="project-content">
-          <p class="eyebrow">QUEST Honors Program · Data Analysis Consulting</p>
-<h3>Safer Homes In Montgomery County</h3>
-          <p>My QUEST team analyzed home repair applications, household need, and regional spending for Rebuilding Together Montgomery County to support outreach and funding discussions.</p>
-          <a class="text-link" href="safer-homes.html">Read the RTMC Case Study <span aria-hidden="true">↗</span></a>
+          <p class="eyebrow">University Honors College Capstone</p>
+          <h3>FestiFind</h3>
+          <p>A wearable Bluetooth tracker concept based on rave bracelets, designed to help friends find each other at crowded events.</p>
+          <a class="text-link" href="festifind.html">Read the Case Study <span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+      <article class="project-card">
+        <div class="trace-card" aria-hidden="true">
+          <div class="trace-panel">
+            <p>CMSC 420 project series</p>
+            <pre><code>Adjacency matrix
+Binary search tree
+B-tree
+EKD tree
+Compressed trie
+Directed graphs and DAGs</code></pre>
+          </div>
+        </div>
+        <div class="project-content">
+          <p class="eyebrow">CMSC420 &middot; Reverse Engineering Advanced Data Structures</p>
+          <h3>Black-Box Algorithms</h3>
+          <p>Across six projects, I used Gradescope traces to reverse-engineer data structure and graph algorithms, from how search trees handle a split to how Kahn's algorithm picks the next vertex.</p>
+          <a class="text-link" href="black-box-algorithms.html">Explore the CMSC420 case study</a>
+        </div>
+      </article>
+      <article class="project-card">
+        <figure class="planner-brand">
+          <img src="assets/activity-planner-icon.png" width="256" height="256" loading="lazy" alt="">
+        </figure>
+        <div class="project-content">
+          <p class="eyebrow">CMSC335 &middot; Full-Stack Web Development</p>
+          <h3>Activity Planner</h3>
+          <p>A web app that pairs your personal activity schedule with forecasts from OpenWeatherMap so you can plan around the weather.</p>
+          <a class="text-link" href="activity-planner.html">Explore Activity Planner</a>
+        </div>
+      </article>
+      <article class="project-card">
+        <figure class="project-image project-image--bag-buddy">
+          <img src="assets/bag-buddy-presentation.jpg" width="1280" height="853" loading="lazy" alt="The Bag Buddy team presents beneath a projected slide showing the inside of a bag.">
+        </figure>
+        <div class="project-content">
+          <p class="eyebrow">QUEST Honors Program · Product Design Project</p>
+          <h3>Bag Buddy</h3>
+          <p>A bag organizer designed to give small, easy-to-lose items a place of their own.</p>
+          <a class="text-link" href="bag-buddy.html">Read the Bag Buddy Case Study <span aria-hidden="true">↗</span></a>
         </div>
       </article>
     </section>
@@ -130,18 +160,23 @@
         <h3>Skills</h3>
 <h4 id="tech-skills-title">Tech And Programming</h4>
         <ul class="skill-list" aria-labelledby="tech-skills-title">
-          <li>Java & Object-Oriented Programming</li>
-          <li>C & Unix/Linux systems programming</li>
+          <li>Java &amp; Object-Oriented Programming</li>
+          <li>C &amp; Unix/Linux Systems Programming</li>
           <li>Python</li>
-          <li>OCaml & Rust</li>
-          <li>HTML, CSS, &  JavaScript</li>
-          <li>Kotlin & Android App Development</li>
+          <li>OCaml &amp; Rust</li>
+          <li>HTML, CSS &amp; JavaScript</li>
+          <li>Kotlin &amp; Android App Development</li>
+          <li>Android XML Layouts &amp; MVC Architecture</li>
+          <li>Firebase Authentication &amp; Realtime Database</li>
+          <li>Node.js, Express &amp; EJS</li>
+          <li>MongoDB &amp; Mongoose</li>
+          <li>Data Structures &amp; Algorithm Design</li>
+          <li>Black-Box Testing &amp; Reverse Engineering</li>
+          <li>Test Case Design &amp; Trace-Based Debugging</li>
           <li>Git</li>
           <li>Bluetooth Low Energy Technology</li>
-          <li>Node.js</li>
-          <li>MongoDB</li>
           <li>Pandas</li>
-          <li>Statistical Modeling, Machine Learning, & Data Visualization</li>  
+          <li>Statistical Modeling, Machine Learning &amp; Data Visualization</li>
         </ul>
         <h4 id="other-skills-title">Other Skills</h4>
         <ul class="skill-list" aria-labelledby="other-skills-title">
@@ -152,6 +187,7 @@
           <li>Personas</li>
           <li>DMAIC Process</li>
           <li>Team Leadership</li>
+          <li>Technical Documentation</li>
         </ul>
       </div>
     </section>
@@ -159,7 +195,7 @@
   <footer class="site-footer">
     <div class="wrap footer-inner">
       <span>Vincent Von Wachter</span>
-      <a href="https://www.linkedin.com/in/vincent-von-wachter-945246315/">LinkedIn <span aria-hidden="true">↗</span></a>
+      <a href="https://www.linkedin.com/in/vincent-von-wachter-945246315/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a>
     </div>
   </footer>
 </body>
